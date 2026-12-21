@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Приход Преображения Господня, Дананг</title>
+<title>Православный приход Преображения Господня в Дананге</title>
 <meta name="claude:search" content="Website of an Orthodox Christian parish in Da Nang, Vietnam, in Russian, Vietnamese and English with a language switch. Visitors read about the community, see photos from Vietnamese cities, and open official documents prepared for landlords. Minimal beige and brown design with an eight-pointed Orthodox cross, like a calm parish site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,12 +40,12 @@ nav a:hover{color:var(--ink)}
 .lang button[aria-pressed=true]{background:var(--brown);color:#fff}
 .lang button:focus-visible,.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media(max-width:900px){nav{display:none}.lang{margin-inline-start:auto}}
-@media(max-width:560px){header .wrap{flex-wrap:nowrap;gap:10px;min-height:60px}.brand{font-size:16px;gap:8px}.brand svg{width:18px;height:28px}.lang button{min-width:38px}}
+@media(max-width:560px){header .wrap{flex-wrap:nowrap;gap:10px;min-height:60px}.brand{font-size:16px;gap:8px}.brand:lang(ru){font-size:clamp(14px,4.5vw,16px)}.brand svg{width:18px;height:28px}.lang button{min-width:38px}}
 </style>
 <header>
   <div class="wrap">
     <a class="brand" href="#top">
-      <svg width="26" height="40" viewBox="0 0 26 40" aria-hidden="true"><g fill="currentColor"><rect x="11.5" y="0" width="3" height="40"/><rect x="7" y="5" width="12" height="2.6"/><rect x="2" y="12" width="22" height="3"/><rect x="5" y="28.5" width="16" height="3" transform="rotate(-22 13 30)"/></g></svg>
+      <svg width="26" height="40" viewBox="0 0 26 40" aria-hidden="true"><g fill="currentColor"><rect x="11.5" y="0" width="3" height="40"/><rect x="7" y="5" width="12" height="2.6"/><rect x="2" y="12" width="22" height="3"/><rect x="5" y="28.5" width="16" height="3" transform="rotate(22 13 30)"/></g></svg>
       <span data-i="brand"></span>
     </a>
     <nav>
@@ -64,7 +64,9 @@ nav a:hover{color:var(--ink)}
 <style>
 .hero{padding:0;background:var(--bg2)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;min-height:min(640px,82vh);padding-block:48px}
-.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:20px}
+.hero .wrap > :first-child{container-type:inline-size}
+.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:20px;text-wrap:balance}
+.hero h1:lang(ru){font-size:min(clamp(40px,6vw,64px),10cqi)}
 .hero .lead{margin-bottom:28px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:4px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--brown)}
@@ -241,7 +243,7 @@ footer svg{color:var(--brown)}
 </style>
 <footer>
   <div class="wrap">
-    <svg width="16" height="25" viewBox="0 0 26 40" aria-hidden="true"><g fill="currentColor"><rect x="11.5" y="0" width="3" height="40"/><rect x="7" y="5" width="12" height="2.6"/><rect x="2" y="12" width="22" height="3"/><rect x="5" y="28.5" width="16" height="3" transform="rotate(-22 13 30)"/></g></svg>
+    <svg width="16" height="25" viewBox="0 0 26 40" aria-hidden="true"><g fill="currentColor"><rect x="11.5" y="0" width="3" height="40"/><rect x="7" y="5" width="12" height="2.6"/><rect x="2" y="12" width="22" height="3"/><rect x="5" y="28.5" width="16" height="3" transform="rotate(22 13 30)"/></g></svg>
     <span data-i="foot"></span>
   </div>
 </footer>
@@ -249,9 +251,9 @@ footer svg{color:var(--brown)}
 <script>
 {
 const T={
-ru:{brand:"Приход Преображения Господня<br>Дананг",nav_about:"О приходе",nav_land:"Арендодателям",nav_docs:"Документы",nav_comm:"Община",nav_contact:"Контакты",
-h1:"Русская Православная Церковь в Дананге",
-hero_p:"Приход Преображения Господня — православная община Дананга. Сейчас мы ищем постоянное помещение для богослужений. Здесь собраны сведения о приходе и официальные документы — на русском, вьетнамском и английском.",
+ru:{brand:"Православный приход<br>Дананг",nav_about:"О приходе",nav_land:"Арендодателям",nav_docs:"Документы",nav_comm:"Община",nav_contact:"Контакты",
+h1:"Православный приход Преображения Господня в Дананге",
+hero_p:"Наша община ищет постоянное помещение в Дананге для богослужений. Здесь собраны сведения о приходе и официальные документы — на русском, вьетнамском и английском.",
 btn_docs:"Смотреть документы",btn_contact:"Связаться с нами",
 about_h:"О приходе",
 about_p1:"Приход Преображения Господня учреждён 2 декабря 2026 года на учредительном приходском собрании под председательством митрополита Павла, управляющего Филиппинско-Вьетнамской епархией. Это пятый приход Русской Православной Церкви во Вьетнаме. На собрании присутствовал Генеральный консул России в Дананге.",
@@ -277,8 +279,8 @@ sched_h:"Расписание богослужений",
 sched:[["Суббота","Всенощное бдение · <span class=blank>время</span>"],["Воскресенье","Божественная литургия · <span class=blank>время</span>"],["Праздники","По объявлению"]],
 foot:"Русская Православная Церковь · Дананг, Вьетнам"},
 
-vi:{brand:"Giáo xứ Chúa Hiển Dung<br>Đà Nẵng",nav_about:"Giới thiệu",nav_land:"Dành cho chủ nhà",nav_docs:"Giấy tờ",nav_comm:"Cộng đoàn",nav_contact:"Liên hệ",
-h1:"Giáo hội Chính Thống giáo Nga tại Đà Nẵng",
+vi:{brand:"Giáo xứ Chính Thống giáo<br>Đà Nẵng",nav_about:"Giới thiệu",nav_land:"Dành cho chủ nhà",nav_docs:"Giấy tờ",nav_comm:"Cộng đoàn",nav_contact:"Liên hệ",
+h1:"Giáo xứ Chính Thống giáo Chúa Hiển Dung tại Đà Nẵng",
 hero_p:"Giáo xứ Chúa Hiển Dung là cộng đoàn Chính Thống giáo tại Đà Nẵng. Chúng tôi đang tìm một địa điểm cố định để cử hành phụng vụ. Tại đây có thông tin về giáo xứ và các giấy tờ chính thức bằng tiếng Nga, tiếng Việt và tiếng Anh.",
 btn_docs:"Xem giấy tờ",btn_contact:"Liên hệ với chúng tôi",
 about_h:"Về giáo xứ",
@@ -305,8 +307,8 @@ sched_h:"Lịch phụng vụ",
 sched:[["Thứ Bảy","Kinh Chiều và Kinh Sáng · <span class=blank>giờ</span>"],["Chủ nhật","Phụng vụ Thánh · <span class=blank>giờ</span>"],["Ngày lễ","Theo thông báo"]],
 foot:"Giáo hội Chính Thống giáo Nga · Đà Nẵng, Việt Nam"},
 
-en:{brand:"Parish of the Transfiguration<br>Da Nang",nav_about:"About",nav_land:"For landlords",nav_docs:"Documents",nav_comm:"Community",nav_contact:"Contact",
-h1:"Russian Orthodox Church in Da Nang",
+en:{brand:"Orthodox Parish<br>Da Nang",nav_about:"About",nav_land:"For landlords",nav_docs:"Documents",nav_comm:"Community",nav_contact:"Contact",
+h1:"Orthodox Parish of the Transfiguration in Da Nang",
 hero_p:"The Parish of the Transfiguration of the Lord is the Orthodox community of Da Nang. We are looking for a permanent place for worship. Here you will find information about the parish and its official documents in Russian, Vietnamese and English.",
 btn_docs:"View documents",btn_contact:"Contact us",
 about_h:"About the parish",
@@ -333,7 +335,7 @@ sched_h:"Service schedule",
 sched:[["Saturday","All-Night Vigil · <span class=blank>time</span>"],["Sunday","Divine Liturgy · <span class=blank>time</span>"],["Feast days","As announced"]],
 foot:"Russian Orthodox Church · Da Nang, Vietnam"}
 };
-const docIcon='<svg width="16" height="25" viewBox="0 0 26 40" aria-hidden="true"><g fill="currentColor"><rect x="11.5" y="0" width="3" height="40"/><rect x="7" y="5" width="12" height="2.6"/><rect x="2" y="12" width="22" height="3"/><rect x="5" y="28.5" width="16" height="3" transform="rotate(-22 13 30)"/></g></svg>';
+const docIcon='<svg width="16" height="25" viewBox="0 0 26 40" aria-hidden="true"><g fill="currentColor"><rect x="11.5" y="0" width="3" height="40"/><rect x="7" y="5" width="12" height="2.6"/><rect x="2" y="12" width="22" height="3"/><rect x="5" y="28.5" width="16" height="3" transform="rotate(22 13 30)"/></g></svg>';
 const camera='<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
 const $=id=>document.getElementById(id);
 const PH=['danang-assembly.jpg','danang-worship.jpg','hanoi-community.jpg','hcmc-community.jpg','danang-worship-2.jpg','hcmc-community-2.jpg','hcmc-liturgy-2.jpg','vungtau-liturgy.jpg','vungtau-community.jpg','nhatrang-1.jpg','nhatrang-2.jpg','nhatrang-3.jpg'];
